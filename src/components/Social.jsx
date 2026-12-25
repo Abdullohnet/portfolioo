@@ -72,7 +72,7 @@ export default function Social() {
               })} scale-[80%]`}
               onClick={() => {
                 window?.open(
-                  "mailto:nurmukhammedov.dev@gmail.com?subject=Nurmukhammedov Abdullohga xat"
+                  "mailto:nurmukhammedovabdulloh@gmail.com?subject=Nurmukhammedov Abdullohga xat"
                 );
               }}
             >
