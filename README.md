@@ -1,3 +1,2 @@
-## ilhomlandim.uz
-# portfolioo
+## stackflowx.uz
 # portfolioo
